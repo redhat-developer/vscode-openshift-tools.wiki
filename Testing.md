@@ -14,7 +14,7 @@ Open you web browser at localhost:3000
 
 Select `View -> Find Command` and search for `Plugin: Deploy Plugin by Id`
 
-Then enter either the URL to your VSIX file or `vscode:extension-id` (vscode:redhat.vscode-openshift-connector in our case)
+Then enter either the URL to your VSIX file or `vscode:extension/extension-id` (vscode:extension/redhat.vscode-openshift-connector in our case)
 
 Once your extension has been loaded, you can execute the command: `View -> Find Command` and filter with `OpenShift`
 
