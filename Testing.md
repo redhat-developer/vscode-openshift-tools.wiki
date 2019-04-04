@@ -4,9 +4,15 @@ Here are the steps to follow in order to test the extension in Theia.
 
 ## Launch Theia
 
+Linux:
+
 `docker run -it --rm -p 3000:3000 -v "$(pwd):/home/project:cached" theiaide/theia-full:next`
 
-The current directory will be used to host the projects you will then load in Thiea
+Windows:
+
+`docker run -it --rm -p 3000:3000 -v "%cd%:/home/project:cached" theiaide/theia-full:next`
+
+The current directory will be used to host the projects you will then load in Theia
 
 ## Install the extension
 
