@@ -53,6 +53,7 @@ $ minishift addon apply redhat-registry-login -a REGISTRY_USERNAME=<redhat-devel
 
 Info: The _username_ and _password_ refer to the credentials needed to accesss [registry.redhat.io](https://registry.redhat.io). Users need to create account at [developers.redhat.com](https://developers.redhat.com).
 
+```
 $ minishift addon apply xpaas
 ```
 
