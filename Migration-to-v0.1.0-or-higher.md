@@ -18,7 +18,15 @@ Migration consists of three steps:
 * Undeploy imported components before pushing them to the cluster.
 
 ### Update resources in cluster
+
+#### Starting from v0.1.0 and up till v0.1.4
+
 When new version of extension accesses cluster first time it checks if there are any components or services deployed using previous version. If any resources created with previous version detected, request for update appears.
+
+#### Starting from v0.1.5 and newer
+
+The extension does not check if there are any components or services in cluster that require migration to work with new release. To start migration use command `OpenShift: Migrate Components created with Extension v0.0.23 or earlier` from command palette.
+
 
 > WARNING !!! Backup your cluster resources from all accessible projects before continue
 
