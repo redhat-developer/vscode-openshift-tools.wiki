@@ -1,4 +1,4 @@
-# Migration Guide to v0.1.0+ OpenShift Connector
+# Migration Guide to OpenShift Connector v0.1.0+
 
 ## When migration is required
 
