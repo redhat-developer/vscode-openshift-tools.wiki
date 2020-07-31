@@ -27,6 +27,9 @@ When new version of extension accesses cluster first time it checks if there are
 
 The extension does not check if there are any components or services in cluster that require migration to work with new release. To start migration use command `OpenShift: Migrate Components created with Extension v0.0.23 or earlier` from command palette.
 
+#### Starting from v0.1.6 and newer
+
+The migration command is removed. If you need to migrate your component, please install extension v0.1.5 and execute migration command `OpenShift: Migrate Components created with Extension v0.0.23 or earlier` from command palette.
 
 > WARNING !!! Backup your cluster resources from all accessible projects before continue
 
