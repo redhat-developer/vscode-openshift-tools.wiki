@@ -1,7 +1,7 @@
 Welcome !! Let the story with OpenShift begin :) 
 
 ## Configure OpenShift
-Currently the quick way to configure and run OpenShift is using either:
+Currently the quick way to configure and run OpenShift 3.x is using either:
 * Minishift
 * Container Development Kit
 
